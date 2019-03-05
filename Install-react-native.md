@@ -1,0 +1,2 @@
+- using yarn to setup project
+- using "realm": "2.19.0-rc.5",maybe using node version 10
